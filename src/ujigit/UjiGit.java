@@ -15,6 +15,7 @@ public class UjiGit {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        System.out.println("Coba coding 1 baris");
     }
     
 }
